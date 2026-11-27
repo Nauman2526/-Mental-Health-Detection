@@ -1,0 +1,52 @@
+# Secrets and local configuration
+**/.env
+!**/.env.example
+
+# Python
+**/__pycache__/
+**/*.py[cod]
+backend/venv/
+backend/.venv/
+.venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Node and frontend builds
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+frontend/ui-*.png
+*.tsbuildinfo
+
+# Runtime data and caches
+backend/chroma_db/
+backend/.cache/
+*.log
+
+# Large model weights are distributed separately
+backend/models/**/*.safetensors
+backend/models/**/*.bin
+backend/models/**/*.pt
+backend/models/**/*.pth
+backend/models/**/*.onnx
+backend/models/**/*.tflite
+backend/models/**/*.keras
+backend/models/**/*.h5
+
+# FYP artifacts unrelated to the application repository
+/*.docx
+/*.pdf
+/*.ipynb
+/*.zip
+/FERPlus_V2_Complete_Export/
+/final_aadhi_roberta_mental_health_6class_model/
+/nomi_roberta_groq_whisper_voice_text_final_outputs/
+/proposal_render/
+
+# Editor and operating-system files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+desktop.ini

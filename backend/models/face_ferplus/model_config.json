@@ -1,0 +1,47 @@
+{
+  "project": "FER+ V2",
+  "dataset": "FER2013 images + official Microsoft FER+ annotations",
+  "ferplus_label_mode": "crossentropy_soft_distribution",
+  "official_split": {
+    "train": "Training",
+    "validation": "PublicTest",
+    "test": "PrivateTest"
+  },
+  "classes": [
+    "Neutral",
+    "Happiness",
+    "Surprise",
+    "Sadness",
+    "Anger",
+    "Disgust",
+    "Fear",
+    "Contempt"
+  ],
+  "input_shape": [
+    160,
+    160,
+    3
+  ],
+  "input_dtype": "float32",
+  "input_pixel_range": [
+    0,
+    255
+  ],
+  "resize": "bilinear + clip[0,255]",
+  "backbone": "EfficientNetV2B2 ImageNet",
+  "attention": "proper CBAM",
+  "class_weight_power": 0.5,
+  "class_weight_vector": [
+    0.7075608372688293,
+    0.792883038520813,
+    1.1665529012680054,
+    1.1133570671081543,
+    1.3956502676010132,
+    3.4896786212921143,
+    2.4479222297668457,
+    3.4896786212921143
+  ],
+  "tta_selected_on_validation": false,
+  "gradcam_layer": "attention_features",
+  "spatial_attention_layer": "cbam_spatial_map"
+}

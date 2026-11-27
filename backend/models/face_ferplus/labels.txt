@@ -1,0 +1,1 @@
+Neutral\nHappiness\nSurprise\nSadness\nAnger\nDisgust\nFear\nContempt\n
